@@ -1,0 +1,104 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+}
+
+.section-hero {
+	height: 343px;
+	background-image: url("images/township.jpg");
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+}
+
+.hero-h1 {
+	padding: 8px 16px;
+	background-color: #1D3557;
+	width: 200px;
+	margin-left: auto;
+	margin-right: auto;
+	color: #F1FAEE;
+	border-radius: 10px;
+	border: 1px solid #F1FAEE;
+}
+
+.hero-h2 {
+	padding: 10px 20px;
+	background-color: #457B9D;
+	color: #F1FAEE;
+	width: 400px;
+	margin-left: auto;
+	margin-right: auto;
+	border-radius: 10px;
+	border: 1px solid #F1FAEE;
+}
+
+.section-activities {
+	background-color: #F1FAEE;
+}
+
+.activities-h3 {
+	font-size: 24px;
+	color: #1D3557;
+}
+
+.activities-item {
+	display: flex;
+	justify-content: space-around;
+	padding: 20px;
+	}
+
+.activity-park, .activity-kayak, .activity-camp {
+	width: 400px;
+	height: 400px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	}
+
+.img-kayak, .img-park, .img-camp {
+	width: 200px;
+	height: 200px;
+	border-radius: 50%;
+}
+
+.section-guide {
+	display: flex;
+	padding: 20px ;
+	background-color: #A8DADC;
+	width: 600px;
+	margin: 20px auto;
+	border-radius: 20px;
+}
+
+.img-guide {
+	width: 400px;
+	height: 400px;
+	border-radius: 10px;
+}
+
+.txt-guide {
+	width: 200px;
+	margin: 20px 10px;
+	font-style: italic;
+	color: #1D3557;
+}
+
+.biodata {
+	text-align: center;
+}
+
+h4, h3, h2  {
+	color: #1D3557;
+}
+	
